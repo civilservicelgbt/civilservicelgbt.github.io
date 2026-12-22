@@ -3,6 +3,7 @@
 source 'https://rubygems.org'
 
 gem 'jekyll', '~> 4.0'
+gem "bigdecimal" # Required by Liquid on Ruby 3.4+
 
 group :jekyll_plugins do
   gem "jekyll-remote-theme"
